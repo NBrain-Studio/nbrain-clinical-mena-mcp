@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-clinical-mena-mcp",
+  "description": "Official 10-tool MCP server for Clinical LOINC/eGFR/FHIR, MENA Geodesy/Cadastre & Telecom E.164",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-clinical-mena-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbrain-studio.github.io/nbrain-clinical-mena-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

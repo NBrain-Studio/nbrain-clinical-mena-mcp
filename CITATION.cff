@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "nbrain-clinical-mena-mcp: Official Model Context Protocol (MCP) Server for Clinical LOINC/eGFR/FHIR Diagnostics, MENA National Address/Cadastre/Geodesy & Telecom E.164/GSM-7 Compliance"
+type: software
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain (nbra.in)"
+repository-code: "https://github.com/NBrain-Studio/nbrain-clinical-mena-mcp"
+url: "https://nbrain-studio.github.io/nbrain-clinical-mena-mcp/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"

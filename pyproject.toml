@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-clinical-mena-mcp"
+version = "1.0.0"
+description = "Zero-dependency Model Context Protocol (MCP) server exposing 10 deterministic Clinical Lab (LOINC/eGFR/FHIR), MENA Cadastre/Geodesy & Telecom E.164/SMS tools"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
+
+[project.scripts]
+nbrain-clinical-mena-mcp = "nbrain_clinical_mena_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
